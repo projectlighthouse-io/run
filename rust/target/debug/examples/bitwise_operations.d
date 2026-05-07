@@ -1,0 +1,1 @@
+/Users/paryan/dev/thearyanahmed/lighthouse/workspace/misc/run/rust/target/debug/examples/bitwise_operations: /Users/paryan/dev/thearyanahmed/lighthouse/workspace/misc/run/rust/examples/bitwise_operations.rs
