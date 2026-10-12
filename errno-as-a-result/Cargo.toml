@@ -1,0 +1,12 @@
+[package]
+name = "errno_lesson"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+libc = "0.2"
+nix = { version = "0.29", features = ["process", "sched", "mount", "hostname", "fs", "signal", "user", "poll"] }
+
+[[bin]]
+name = "demos"
+path = "src/main.rs"

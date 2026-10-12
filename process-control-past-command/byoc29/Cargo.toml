@@ -1,0 +1,14 @@
+[package]
+name = "byoc"
+version = "0.1.0"
+edition = "2021"
+default-run = "byoc"
+description = "Book #5 — Build Your Own Container. Chapter-by-chapter runc-lite in Rust."
+
+[dependencies]
+libc = "0.2"
+nix = { version = "0.29", features = ["process", "sched", "mount", "hostname", "fs", "signal", "user"] }
+
+[[bin]]
+name = "byoc"
+path = "src/main.rs"
