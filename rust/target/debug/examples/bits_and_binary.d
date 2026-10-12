@@ -1,1 +1,0 @@
-/Users/paryan/dev/thearyanahmed/lighthouse/workspace/misc/run/rust/target/debug/examples/bits_and_binary: /Users/paryan/dev/thearyanahmed/lighthouse/workspace/misc/run/rust/examples/bits_and_binary.rs

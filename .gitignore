@@ -1,0 +1,8 @@
+target/
+.cargo/
+.DS_Store
+
+# downloaded or compiled binaries
+two-heaps/swm
+byoc-ch1/alpine-rootfs.tar.gz
+byoc-ch1/runc.arm64
